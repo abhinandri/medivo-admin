@@ -1,0 +1,29 @@
+{
+  "flutter": {
+    "platforms": {
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "drapp-aed21",
+          "configurations": {
+            "web": "1:60602478316:web:6d932ffee08bedd6eaffc9"
+          }
+        }
+      }
+    }
+  },
+  "hosting": {
+    "site": "medivo-admin",
+    "public": "build/web",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**"
+    ],
+    "rewrites": [
+      {
+        "source": "**",
+        "destination": "/index.html"
+      }
+    ]
+  }
+}
